@@ -1,0 +1,15 @@
+{
+  "name": "realtime-rooms-server",
+  "version": "1.0.0",
+  "description": "Servidor WebSocket de salas compartidas — join, presencia, movimiento, chat, heartbeat",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ws": "^8.21.3"
+  }
+}
